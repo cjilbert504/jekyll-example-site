@@ -1,0 +1,23 @@
+title: "Meridian Studio"
+tagline: "Design. Build. Launch."
+description: "A creative studio crafting thoughtful digital experiences for brands that care about quality."
+email: hello@meridianstudio.io
+url: "https://meridianstudio.io"
+author: "Elena Vasquez"
+
+# Build settings
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+
+# Navigation
+nav:
+  - title: Home
+    url: /
+  - title: About
+    url: /about/
+  - title: Blog
+    url: /blog/
+  - title: Services
+    url: /services/
+  - title: Contact
+    url: /contact/

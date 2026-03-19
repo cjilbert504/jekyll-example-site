@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shipping Faster Without Cutting Corners — Meridian Studio</title>
+  <meta name="description" content="A creative studio crafting thoughtful digital experiences for brands that care about quality.">
+  <link rel="stylesheet" href="/assets/css/main.css">
+</head>
+<body>
+
+  <header>
+    <div class="wrapper">
+      <a href="/" class="site-title">Meridian Studio</a>
+      <nav>
+        
+          <a href="/" >Home</a>
+        
+          <a href="/about/" >About</a>
+        
+          <a href="/blog/" >Blog</a>
+        
+          <a href="/services/" >Services</a>
+        
+          <a href="/contact/" >Contact</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article>
+  <div class="wrapper">
+    <div class="post-header">
+      <p class="section-label">Blog</p>
+      <h1>Shipping Faster Without Cutting Corners</h1>
+      <p class="post-meta">
+        January 22, 2026 &nbsp;·&nbsp; Marcus Obi
+         &nbsp;·&nbsp; Engineering
+      </p>
+    </div>
+    <div class="post-content">
+      <p>There’s a persistent myth in software development that shipping fast means shipping sloppy. Corners get cut. Tests go unwritten. Tech debt accumulates. Eventually, velocity grinds to a halt and you’re paying back everything you borrowed.</p>
+
+<p>We’ve shipped dozens of products at Meridian. Here’s what we’ve learned about moving quickly without making a mess.</p>
+
+<h2 id="define-done-before-you-start">Define “done” before you start</h2>
+
+<p>Scope creep is the number one killer of shipping velocity — not technical difficulty. The best way to ship fast is to get ruthlessly clear about what version 1 actually is before anyone writes any code.</p>
+
+<p>We run a short scoping session at the start of every project with one agenda item: what is the smallest version of this thing that is genuinely useful to a real user? Everything else goes into a backlog. You can always ship v1.1 next week.</p>
+
+<h2 id="tests-arent-the-enemy-of-speed">Tests aren’t the enemy of speed</h2>
+
+<p>A common false economy: skip the tests to ship faster. This works for exactly one iteration. After that, every change becomes slower because you’re afraid to break things. Manual QA takes longer with every release. A bug in production costs ten times as much to fix as one caught in CI.</p>
+
+<p>Our rule: write tests for anything that would be embarrassing to break in production. That’s usually not everything — it’s the core happy paths and the payment flow.</p>
+
+<h2 id="the-8020-of-performance-optimization">The 80/20 of performance optimization</h2>
+
+<p>Don’t optimize prematurely. But do take 20% of the time you’d otherwise spend on premature optimization and apply it to:</p>
+
+<ul>
+  <li>Correct database indexes from the start</li>
+  <li>N+1 query detection in your ORM</li>
+  <li>Lazy loading images and heavy assets</li>
+</ul>
+
+<p>These are cheap to get right initially and extremely painful to retrofit later.</p>
+
+<h2 id="batch-your-decisions-not-your-work">Batch your decisions, not your work</h2>
+
+<p>One of the biggest time sinks in any project is decision-making latency. You write code, you need a design decision, you wait two days, you come back, you’ve lost context.</p>
+
+<p>We batch design decisions into weekly reviews, not ad-hoc Slack threads. Everything that’s blocking engineering gets resolved in one 45-minute session. This keeps engineers in flow and keeps decisions from stacking up.</p>
+
+<h2 id="what-to-defer-and-what-not-to">What to defer (and what not to)</h2>
+
+<p>Some things are genuinely safe to defer:</p>
+
+<ul>
+  <li>Internationalization (unless you’re launching in multiple markets)</li>
+  <li>Advanced analytics and custom dashboards</li>
+  <li>Admin tooling and internal dashboards</li>
+  <li>SEO optimization beyond the basics</li>
+</ul>
+
+<p>Some things that look deferrable but aren’t:</p>
+
+<ul>
+  <li><strong>Authentication and authorization.</strong> Retrofitting a permissions model is brutal.</li>
+  <li><strong>Data schema decisions.</strong> Migrations are painful. Think ahead.</li>
+  <li><strong>Accessibility.</strong> Retrofitting ARIA and keyboard nav is far harder than building it in from the start.</li>
+</ul>
+
+<p>The pattern: defer things that live at the edges of the system. Don’t defer things that are woven through the core.</p>
+
+<h2 id="ship-often-not-just-fast">Ship often, not just fast</h2>
+
+<p>Ultimately, the teams that ship most reliably aren’t the ones who work the hardest in sprint — they’re the ones who’ve built a culture of small, frequent releases. Each release is low-stakes. The deployment muscles are well-exercised. The team isn’t afraid of the deploy button.</p>
+
+<p>Optimize for deployment frequency, and raw speed tends to follow.</p>
+
+    </div>
+  </div>
+</article>
+
+  </main>
+
+  <footer>
+    <div class="wrapper">
+      <p>&copy; 2026 Meridian Studio &mdash; Built with Jekyll &mdash; hello@meridianstudio.io</p>
+    </div>
+  </footer>
+
+</body>
+</html>

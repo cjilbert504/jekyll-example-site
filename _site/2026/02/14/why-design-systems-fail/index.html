@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Why Design Systems Fail (And What to Do Instead) — Meridian Studio</title>
+  <meta name="description" content="A creative studio crafting thoughtful digital experiences for brands that care about quality.">
+  <link rel="stylesheet" href="/assets/css/main.css">
+</head>
+<body>
+
+  <header>
+    <div class="wrapper">
+      <a href="/" class="site-title">Meridian Studio</a>
+      <nav>
+        
+          <a href="/" >Home</a>
+        
+          <a href="/about/" >About</a>
+        
+          <a href="/blog/" >Blog</a>
+        
+          <a href="/services/" >Services</a>
+        
+          <a href="/contact/" >Contact</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article>
+  <div class="wrapper">
+    <div class="post-header">
+      <p class="section-label">Blog</p>
+      <h1>Why Design Systems Fail (And What to Do Instead)</h1>
+      <p class="post-meta">
+        February 14, 2026 &nbsp;·&nbsp; Elena Vasquez
+         &nbsp;·&nbsp; Design
+      </p>
+    </div>
+    <div class="post-content">
+      <p>After three years of building design systems for clients — and inheriting a few broken ones — I’ve noticed a pattern. The failures rarely come down to the wrong tools or poor documentation. They come down to the same handful of organizational and process mistakes, repeated over and over.</p>
+
+<p>Here’s what I’ve seen go wrong, and what actually works.</p>
+
+<h2 id="the-big-bang-launch-mistake">The “Big Bang” launch mistake</h2>
+
+<p>The first sign a design system is in trouble: a company decides to build one in isolation for six months, then launches it to the team all at once.</p>
+
+<p>The problem is that a design system built without shipping real product is a design system built on assumptions. Components that look elegant in Figma become awkward when they hit actual content. Edge cases that were never considered pile up on day two.</p>
+
+<blockquote>
+  <p>Build the system from the product, not before it. Extract patterns as they emerge — don’t predict them.</p>
+</blockquote>
+
+<p>The teams we’ve seen succeed treat the design system as a living extraction of what they’ve already built, not a speculative foundation for what they plan to build.</p>
+
+<h2 id="nobody-owns-it">Nobody owns it</h2>
+
+<p>Who’s responsible when a component breaks? Who decides when to add a new pattern versus when to adapt an existing one?</p>
+
+<p>In most failing design systems, the answer is “everyone” — which really means “nobody.” The system grows inconsistent because every team applies their own judgment without a central arbiter.</p>
+
+<p>The fix isn’t necessarily a dedicated design systems team (though that helps at scale). It’s designating a single decision-maker — even part-time — who treats the system like a product.</p>
+
+<h2 id="it-doesnt-handle-real-content">It doesn’t handle real content</h2>
+
+<p>Dummy text and perfect 1:1 images are the enemy of a resilient component library. Build your components against realistic content from day one:</p>
+
+<ul>
+  <li>Long names that overflow</li>
+  <li>Missing images or broken states</li>
+  <li>Error messages and empty states</li>
+  <li>Right-to-left text if you’re planning to localize</li>
+</ul>
+
+<p>If your components only look good with lorem ipsum, they’re going to fail in production.</p>
+
+<h2 id="documentation-that-nobody-reads">Documentation that nobody reads</h2>
+
+<p>Most design system docs are written for the person who built the system. They explain architecture decisions, document every prop, and walk through edge cases — none of which helps a new engineer who just needs to know which button variant to use.</p>
+
+<p>Write documentation for the person who’s context-switching into your codebase at 3pm on a Friday, not for you. Lead with the decision, not the reasoning. Show code snippets that can be copy-pasted. Keep examples next to the component, not in a separate Notion doc.</p>
+
+<h2 id="what-actually-works">What actually works</h2>
+
+<p>After all of it, the design systems we’ve seen thrive share a few traits:</p>
+
+<ol>
+  <li><strong>They launched with a narrow scope</strong> — three or four core components, not 40</li>
+  <li><strong>They had a named owner</strong> with authority to make decisions</li>
+  <li><strong>They were adopted bottom-up</strong> — built alongside real features, not handed down from on high</li>
+  <li><strong>Documentation was versioned with the code</strong> — living in the repo, not a separate tool</li>
+</ol>
+
+<p>A design system is infrastructure, not a deliverable. Treat it accordingly.</p>
+
+    </div>
+  </div>
+</article>
+
+  </main>
+
+  <footer>
+    <div class="wrapper">
+      <p>&copy; 2026 Meridian Studio &mdash; Built with Jekyll &mdash; hello@meridianstudio.io</p>
+    </div>
+  </footer>
+
+</body>
+</html>
